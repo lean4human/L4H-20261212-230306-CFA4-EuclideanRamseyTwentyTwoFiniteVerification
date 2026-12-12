@@ -24,6 +24,30 @@
           "value": "二十二项界的有限有理比值覆盖。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "The eleven listed gap values are exact. The first interval covers 104 of the 187 remaining reduced pairs, and the eleven gap intervals cover every other remaining pair.",
+          "correspondence": "The frozen target is the closed declaration ramseyTwentyTwoFiniteVerification.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-2TME6hM6qXSELSeFVW9XmTZrnfeRSl-2Mq14R5dxhh8",
+          "scope": "Section 4.1 and Table 1, pages 7 and 9",
+          "source_statement": "Table 1. Values used in the finite verification. $p$ $u$ $G_{p,22}(u)$ $p$ $u$ $G_{p,22}(u)$ $17$ $1$ $4$ $29$ $7$ $6$ $17$ $2$ $4$ $29$ $14$ $17/3$ $17$ $1/2$ $4$ $29$ $1/4$ $23/4$ $17$ $2/3$ $133/39$ $29$ $157/11$ $731/132$ $17$ $3/5$ $39/10$ $33$ $15/4$ $15/2$ $33$ $23/4$ $8$\nFor the remaining $187$ rational pairs in ( 21 ), Lemma 2.6 applied to the interval in ( 19 ) yields the exact test $\\left\\lceil\\frac{18b-425a}{825}\\right\\rceil\\leq\\left\\lfloor\\frac{32b-400a}{825}\\right\\rfloor.$ This inequality holds for $104$ pairs. For each of the other $83$, take a row $(p,u,G_{p,22}(u))$ from Table 1, put $\\delta=(s-G_{p,22}(u))/110$, with $s=4,6,8$ according to $p=17,29,33$, and test $\\left\\lceil\\frac{2b(u-\\delta)-a(p-2s)}{p}\\right\\rceil\\leq\\left\\lfloor\\frac{2b(u+\\delta)-2as}{p}\\right\\rfloor.$ For every remaining pair, the inequality holds for at least one of the eleven rows. Thus these exact checks cover every pair in ( 21 )."
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "65e2f6ba0a51c852b682dda69eacb341e29c1e7d9057550ccdfe0a129b050c8a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "84d896b54fb67664b57c0ee5bf27d409584fcc37ec03115095fa69f9265c8a3b"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-b5821ebc9753536bad99f54672bb93c3d2c25708",
+        "reviewer": "site-review-2TME6hM6qXSELSeFVW9XmTZrnfeRSl-2Mq14R5dxhh8",
+        "source_sha256": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9",
+        "target_digest": "a59562d2dd486a663b927410470b414b0a8c0b00f5ba8d6ba27b801f93bc73e0"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "b5821ebc9753536bad99f54672bb93c3d2c25708",
         "sha256": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a59562d2dd486a663b927410470b414b0a8c0b00f5ba8d6ba27b801f93bc73e0"
     }
   }

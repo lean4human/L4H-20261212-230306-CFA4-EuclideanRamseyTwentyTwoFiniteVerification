@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Table 1. Values used in the finite verification. $p$ $u$ $G_{p,22}(u)$ $p$ $u$ $G_{p,22}(u)$ $17$ $1$ $4$ $29$ $7$ $6$ $17$ $2$ $4$ $29$ $14$ $17/3$ $17$ $1/2$ $4$ $29$ $1/4$ $23/4$ $17$ $2/3$ $133/39$ $29$ $157/11$ $731/132$ $17$ $3/5$ $39/10$ $33$ $15/4$ $15/2$ $33$ $23/4$ $8$\nFor the remaining $187$ rational pairs in ( 21 ), Lemma 2.6 applied to the interval in ( 19 ) yields the exact test $\\left\\lceil\\frac{18b-425a}{825}\\right\\rceil\\leq\\left\\lfloor\\frac{32b-400a}{825}\\right\\rfloor.$ This inequality holds for $104$ pairs. For each of the other $83$, take a row $(p,u,G_{p,22}(u))$ from Table 1, put $\\delta=(s-G_{p,22}(u))/110$, with $s=4,6,8$ according to $p=17,29,33$, and test $\\left\\lceil\\frac{2b(u-\\delta)-a(p-2s)}{p}\\right\\rceil\\leq\\left\\lfloor\\frac{2b(u+\\delta)-2as}{p}\\right\\rfloor.$ For every remaining pair, the inequality holds for at least one of the eleven rows. Thus these exact checks cover every pair in ( 21 ).",
+      "id": "source-claim",
+      "lean_fragment": "def ramseyTwentyTwoFiniteVerification : Prop := by\n  classical\n  let checked := ramseyTwentyTwoRemainingPairs.filter\n    (fun q => ramseyRationalCovered q.1 q.2 33 8 (9/25) (16/25))\n  exact (∀ (p s : ℕ) (u gap : ℝ), (p,s,u,gap) ∈ ramseyTwentyTwoGapData →\n      ramseyMaxGap p 22 u = gap) ∧\n    ramseyTwentyTwoRemainingPairs.card = 187 ∧ checked.card = 104 ∧\n    (∀ q ∈ ramseyTwentyTwoRemainingPairs \\ checked,\n      ∃ (p s : ℕ) (u gap : ℝ), (p,s,u,gap) ∈ ramseyTwentyTwoGapData ∧\n        let δ := ((s : ℝ)-gap)/110\n        ramseyRationalCovered q.1 q.2 p s (u-δ) (u+δ))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b5821ebc9753536bad99f54672bb93c3d2c25708",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper proves this statement using the methods at the given locator.",
+      "motivation": "Finite rational coverage for the twenty-two-term bound.",
+      "statement": "The eleven listed gap values are exact. The first interval covers 104 of the 187 remaining reduced pairs, and the eleven gap intervals cover every other remaining pair.",
+      "title": "Finite rational coverage for the twenty-two-term bound"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置给出陈述与证明。",
+      "motivation": "二十二项界的有限有理比值覆盖。",
+      "statement": "表列十一个间隙值精确。第一个区间覆盖余下最简分数对中的一百零四个，其余分数对均被十一个间隙区间覆盖。",
+      "title": "二十二项界的有限有理比值覆盖"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CFA4-EuclideanRamseyTwentyTwoFiniteVerification",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "The eleven listed gap values are exact. The first interval covers 104 of the 187 remaining reduced pairs, and the eleven gap intervals cover every other remaining pair.",
+      "correspondence": "The frozen target is the closed declaration ramseyTwentyTwoFiniteVerification.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-2TME6hM6qXSELSeFVW9XmTZrnfeRSl-2Mq14R5dxhh8",
+      "scope": "Section 4.1 and Table 1, pages 7 and 9",
+      "source_statement": "Table 1. Values used in the finite verification. $p$ $u$ $G_{p,22}(u)$ $p$ $u$ $G_{p,22}(u)$ $17$ $1$ $4$ $29$ $7$ $6$ $17$ $2$ $4$ $29$ $14$ $17/3$ $17$ $1/2$ $4$ $29$ $1/4$ $23/4$ $17$ $2/3$ $133/39$ $29$ $157/11$ $731/132$ $17$ $3/5$ $39/10$ $33$ $15/4$ $15/2$ $33$ $23/4$ $8$\nFor the remaining $187$ rational pairs in ( 21 ), Lemma 2.6 applied to the interval in ( 19 ) yields the exact test $\\left\\lceil\\frac{18b-425a}{825}\\right\\rceil\\leq\\left\\lfloor\\frac{32b-400a}{825}\\right\\rfloor.$ This inequality holds for $104$ pairs. For each of the other $83$, take a row $(p,u,G_{p,22}(u))$ from Table 1, put $\\delta=(s-G_{p,22}(u))/110$, with $s=4,6,8$ according to $p=17,29,33$, and test $\\left\\lceil\\frac{2b(u-\\delta)-a(p-2s)}{p}\\right\\rceil\\leq\\left\\lfloor\\frac{2b(u+\\delta)-2as}{p}\\right\\rfloor.$ For every remaining pair, the inequality holds for at least one of the eleven rows. Thus these exact checks cover every pair in ( 21 )."
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-b5821ebc9753536bad99f54672bb93c3d2c25708",
+    "reviewer": "site-review-2TME6hM6qXSELSeFVW9XmTZrnfeRSl-2Mq14R5dxhh8",
+    "source_sha256": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9",
+    "target_digest": "a59562d2dd486a663b927410470b414b0a8c0b00f5ba8d6ba27b801f93bc73e0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Section 4.1 and Table 1, pages 7 and 9",
+    "path": "README.md",
+    "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+    "revision": "b5821ebc9753536bad99f54672bb93c3d2c25708",
+    "sha256": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9"
+  },
+  "source_digest": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9",
+  "sources": {
+    "README.md": {
+      "sha256": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def ramseyResidue (p x : ℝ) : ℝ := x - (⌊x/p⌋ : ℝ) * p\n\nnoncomputable def ramseyCircleGap (p : ℝ) (m : ℕ) (u β : ℝ) : ℝ := by\n  classical\n  let xs := ((Finset.range m).image fun k =>\n    ramseyResidue p (-u*(k : ℝ)^2-β*k)).sort (· ≤ ·)\n  let adjacent := (xs.zip xs.tail).map (fun pair => pair.2-pair.1)\n  exact (adjacent ++ [p + xs.headD 0 - xs.getLastD 0]).foldl max 0\n\nnoncomputable def ramseyMaxGap (p : ℝ) (m : ℕ) (u : ℝ) : ℝ :=\n  sSup (Set.range fun β : ℝ => ramseyCircleGap p m u β)\n\nnoncomputable def ramseyTwentyTwoGapData : List (ℕ × ℕ × ℝ × ℝ) :=\n  [(17,4,1,4),(17,4,2,4),(17,4,1/2,4),(17,4,2/3,133/39),(17,4,3/5,39/10),\n   (29,6,7,6),(29,6,14,17/3),(29,6,1/4,23/4),(29,6,157/11,731/132),\n   (33,8,15/4,15/2),(33,8,23/4,8)]\n\ndef ramseyRationalCovered (a b p s : ℕ) (lo hi : ℝ) : Prop :=\n  let T := (p : ℝ)/2\n  ⌈((b : ℝ)*lo-(a : ℝ)*(T-(s : ℝ)))/T⌉ ≤ ⌊((b : ℝ)*hi-(a : ℝ)*s)/T⌋\n\ndef ramseyTwentyTwoRemainingPairs : Finset (ℕ × ℕ) :=\n  ((Finset.Icc 1 5) ×ˢ (Finset.Icc 1 57)).filter\n    (fun q => q.1.Coprime q.2 ∧ 25*q.1+14*q.2 < 825)\n\ndef ramseyTwentyTwoFiniteVerification : Prop := by\n  classical\n  let checked := ramseyTwentyTwoRemainingPairs.filter\n    (fun q => ramseyRationalCovered q.1 q.2 33 8 (9/25) (16/25))\n  exact (∀ (p s : ℕ) (u gap : ℝ), (p,s,u,gap) ∈ ramseyTwentyTwoGapData →\n      ramseyMaxGap p 22 u = gap) ∧\n    ramseyTwentyTwoRemainingPairs.card = 187 ∧ checked.card = 104 ∧\n    (∀ q ∈ ramseyTwentyTwoRemainingPairs \\ checked,\n      ∃ (p s : ℕ) (u gap : ℝ), (p,s,u,gap) ∈ ramseyTwentyTwoGapData ∧\n        let δ := ((s : ℝ)-gap)/110\n        ramseyRationalCovered q.1 q.2 p s (u-δ) (u+δ))\n\ndef wishpool_target_prop : Prop :=\n  ramseyTwentyTwoFiniteVerification\n",
+    "state": "preparing",
+    "target_digest": "a59562d2dd486a663b927410470b414b0a8c0b00f5ba8d6ba27b801f93bc73e0"
+  },
+  "target_id": "proposition"
+}
