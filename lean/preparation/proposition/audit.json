@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The intervals can be singletons when the reported gap meets the threshold, so the non-strict integer test is essential.",
+      "clause": "source-claim",
+      "conclusion": "The original pair count is one hundred eighty-seven, one hundred four meet the first condition, and the remaining cases meet a table condition.",
+      "definitions": "The pair set is filtered by coprimality and the linear inequality. Each row uses the radius equal to the gap margin divided by one hundred ten.",
+      "dependencies": "The data combine exact collision gaps and integer ceiling-floor comparisons. The compact denominator cutoff is obtained directly from the source inequality.",
+      "hypotheses": "The numerator is from one to five and the denominator is positive. The strict upper inequality forces the denominator to be at most fifty-seven.",
+      "nonvacuity": "The independently computed pair set has one hundred eighty-seven elements and the first interval leaves eighty-three actual rows to check.",
+      "quantifiers": "Each of the eleven data rows is checked. Every reduced pair not covered by the first interval must have a covering row.",
+      "scope_and_credit": "Leung and Yip give equations 21, 22, 26 and 27 with Table 1. The target states the finite certificate for the uniform bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "84d896b54fb67664b57c0ee5bf27d409584fcc37ec03115095fa69f9265c8a3b",
+  "repository": "lean4human/L4H-20261212-230306-CFA4-EuclideanRamseyTwentyTwoFiniteVerification",
+  "reviewer_operation": "site-review-2TME6hM6qXSELSeFVW9XmTZrnfeRSl-2Mq14R5dxhh8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Table 1 on page 7 and Section 4.1 on page 9 are represented by the eleven data rows and both coverage tests. Independent exact arithmetic reproduced every table value and the split into 104 first-interval cases and 83 covered by the other intervals.",
+  "source_digest": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9",
+  "target_id": "proposition"
+}
