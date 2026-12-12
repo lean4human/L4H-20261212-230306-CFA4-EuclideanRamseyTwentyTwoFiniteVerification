@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CFA4-EuclideanRamseyTwentyTwoFiniteVerification",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "The eleven listed gap values are exact. The first interval covers 104 of the 187 remaining reduced pairs, and the eleven gap intervals cover every other remaining pair.",
+          "title": "Finite rational coverage for the twenty-two-term bound",
+          "value": "Finite rational coverage for the twenty-two-term bound."
+        },
+        "zh": {
+          "statement": "表列十一个间隙值精确。第一个区间覆盖余下最简分数对中的一百零四个，其余分数对均被十一个间隙区间覆盖。",
+          "title": "二十二项界的有限有理比值覆盖",
+          "value": "二十二项界的有限有理比值覆盖。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Section 4.1 and Table 1, pages 7 and 9",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "b5821ebc9753536bad99f54672bb93c3d2c25708",
+        "sha256": "890bbff8592113f998c6c31468a10656adcb81249b565e0ef61d8bb156a859b9"
+      },
+      "state": "preparing",
+      "target_digest": "a59562d2dd486a663b927410470b414b0a8c0b00f5ba8d6ba27b801f93bc73e0"
+    }
+  }
 }
